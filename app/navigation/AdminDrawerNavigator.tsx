@@ -3,6 +3,8 @@ import React from "react";
 import { createDrawerNavigator } from "@react-navigation/drawer";
 import CourseManager from "../screens/admin/CourseManager";
 import XMLEditor from "../screens/admin/XMLEditor";
+import McqReview from "../screens/admin/McqReview";
+import AdminNavigator from "./AdminNavigator";
 
 const Drawer = createDrawerNavigator();
 
@@ -15,14 +17,15 @@ const AdminDrawerNavigator = () => {
         options={{ drawerLabel: "Course Manager" }}
       />
       <Drawer.Screen
-        name="XMLEditor"
-        component={XMLEditor}
-        options={{ drawerLabel: "XML Editor" }}
+        name="AdminPanel"
+        component={AdminNavigator}
+        options={{ drawerLabel: "AdminPanel" }}
       />
       <Drawer.Screen
         name="Analytics"
         component={() => <Text>Analytics (Coming Soon)</Text>}
       />
+      
     </Drawer.Navigator>
   );
 };

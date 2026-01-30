@@ -4,12 +4,13 @@ import { createDrawerNavigator } from "@react-navigation/drawer";
 import CourseManager from "../screens/admin/CourseManager";
 import XMLEditor from "../screens/admin/XMLEditor";
 import StudentHome from "../screens/student/StudentHome";
+import CustomStudentDrawerContent from "../components/sidebar/CustomStudentSidebar";
 
 const Drawer = createDrawerNavigator();
 
 const StudentDrawerNavigator = () => {
   return (
-    <Drawer.Navigator initialRouteName="Courses">
+    <Drawer.Navigator drawerContent={(props)=> <CustomStudentDrawerContent {...props}/>} initialRouteName="Courses">
       <Drawer.Screen
         name="Courses"
         component={StudentHome}

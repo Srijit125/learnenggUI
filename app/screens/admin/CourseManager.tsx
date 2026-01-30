@@ -69,7 +69,8 @@ const CourseManager = () => {
             <TouchableOpacity onPress={()=> viewSummary(item.course_id)} style={{padding: 12, borderBottomWidth: 1, borderColor: "#ccc"}}>
                 <Text style={{fontSize: 16, fontWeight: "bold"}}>{item.course_name}</Text>
                 <Text>ID: {item.course_id}</Text>
-                <Button title="Edit XML" onPress={()=>navigator.navigate("XMLEditor", { courseId: item.course_id})}/>
+                <Button title="Edit XML" onPress={()=>navigator.navigate("XMLEditor",{ courseId: item.course_id})}/>
+                <Button title="View MCQs XML" onPress={()=>navigator.navigate("McqReview",{ courseId: item.course_id})}/>
             </TouchableOpacity>
         )}/>
         {selectedSummary && (
